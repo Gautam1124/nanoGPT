@@ -1,0 +1,24 @@
+# data (downloaded via README, not committed)
+input.txt
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# os / editor
+.DS_Store
+.vscode/
+
+# personal / redundant — keep out of the public repo
+REBUILD.md
+req.txt
+sample_output.txt
